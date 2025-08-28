@@ -1,0 +1,1134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Portfolio-(Vishal)</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link rel="icon" type="image/x-icon" href="assets/img2/icon.jpg">
+  
+
+
+
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <!-- =======================================================
+  * Template Name: Kelly
+  * Template URL: https://bootstrapmade.com/kelly-free-bootstrap-cv-resume-html-template/
+  * Updated: Aug 07 2024 with Bootstrap v5.3.3
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+  <!-- icon  -->
+  <!-- Icon font CSS (Colorlib-style icon pack) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/icomoon@1.0.0/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+
+
+
+
+
+  <style>
+    .portfolio-title {
+      font-family: 'Roboto', sans-serif;
+      display: flex;
+      align-items: flex-end;
+      margin: 0;
+    }
+
+    .portfolio-title span {
+      display: inline-block;
+      transition: transform 0.3s ease, color 0.3s ease;
+      text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+      /* optional subtle shadow */
+    }
+
+    /* Letter sizes and heavier font weight */
+    .letter-p {
+      font-size: 40px;
+      font-weight: 900;
+      /* heavier */
+      color: #ff69b4;
+    }
+
+    .letter-o {
+      font-size: 37px;
+      font-weight: 900;
+      color: #ff85c1;
+    }
+
+    .letter-r {
+      font-size: 35px;
+      font-weight: 900;
+      color: #ffa3d1;
+    }
+
+    .letters-rest {
+      font-size: 28px;
+      font-weight: 1000;
+      color: #ffbfe5;
+    }
+
+    /* Hover effect */
+    .portfolio-title span:hover {
+      transform: translateY(-3px) scale(1.1);
+    }
+
+    .portfolio-title {
+
+      text-shadow: 0 0 4px #276ff5ff, 0 0 4px #2798f5ff;
+      will-change: transform, opacity;
+    }
+
+    .hero h2 .line {
+      font-size: 1.8rem;
+      /* smaller on mobile */
+    }
+
+    .hero .btn-get-started {
+      padding: 10px 20px;
+      font-size: 1rem;
+    }
+
+    @media (max-width: 768px) {
+      .hero h2 .line {
+        font-size: 1.5rem;
+      }
+
+      .hero .btn-get-started {
+        padding: 8px 16px;
+        font-size: 0.9rem;
+      }
+    }
+
+
+
+
+
+
+
+    /* h1, h2 {
+  font-weight: bold;
+  font-size: 2.5rem;
+  background: linear-gradient(45deg, #000000, #6b7280);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+  margin-bottom: 0.5rem;
+} */
+
+    @media (max-width: 768px) {
+
+      h1,
+      h2 {
+        font-size: 1.8rem;
+      }
+    }
+
+    .hero {
+      text-align: center;
+      padding: 2rem;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    h2 {
+      font-size: 1.8rem;
+      font-weight: 400;
+    }
+
+    .typing-text {
+      color: #a0187e;
+      font-weight: bold;
+    }
+
+    .cursor {
+      display: inline-block;
+      width: 10px;
+      color: #dd96d1;
+      margin-left: 3px;
+      animation: blink 0.10s infinite;
+    }
+
+    @keyframes blink {
+
+      0%,
+      50% {
+        opacity: 1;
+      }
+
+      51%,
+      100% {
+        opacity: 0;
+      }
+    }
+
+    .content {
+      animation: fadeIn 1.5s ease-in;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Responsive styles */
+    @media (max-width: 768px) {
+      h1 {
+        font-size: 2rem;
+      }
+
+      h2 {
+        font-size: 1.4rem;
+      }
+    }
+
+
+    .cursor::after {
+      content: "|";
+    }
+
+    .hero h1 {
+      font-size: 3.5rem;
+      /* Big text */
+      font-weight: bold;
+      /* Bold text */
+      background: linear-gradient(45deg, #000000, #6b7280);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      color: transparent;
+      text-align: center;
+      padding: 1rem;
+    }
+
+    /* Responsive: Adjust size for mobile */
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 2.2rem;
+      }
+    }
+
+    .ab {
+      color: white;
+    }
+  </style>
+</head>
+
+<body class="index-page">
+
+
+  <header id="header" class="header d-flex align-items-center light-background sticky-top">
+    <div class="container-fluid position-relative d-flex align-items-center justify-content-between">
+
+
+      <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0">
+        <h1 class="portfolio-title">
+          <span class="letter-p">V</span>
+          <span class="letter-o">i</span>
+          <span class="letter-r">s</span>
+          <span class="letters-rest">hal</span>
+        </h1>
+      </a>
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="#about">About-Me</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#resume">Education</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#portfolio">Project</a></li>
+          <li><a href="#contact">Contact</a></li>
+
+          <!-- Add Resume button here for mobile -->
+          <li class="mobile-resume-btn">
+            <button class="btn resume-btn d-inline-flex align-items-center justify-content-center">Resume</button>
+          </li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+      <!-- Keep this Resume button for desktop only -->
+      <div class="Resume">
+        <a href="resume.pdf" download class="btn resume-btn d-inline-flex align-items-center">
+          Resume
+        </a>
+      </div>
+
+
+
+    </div>
+  </header>
+  <main class="main">
+    <!-- Hero Section -->
+
+    <section id="hero" class="hero section">
+      <img src="assets/img2/baimg.jpeg" alt="" data-aos="fade-in">
+      <div class="hero">
+        <div class="content">
+          <h1>Hi I'm Vishal</h1>
+          <h2>I'm a <span class="typing-text"></span><span class="cursor"></span></h2>
+          <!-- <div class="Resume">
+            <button class="btn resume-btn d-inline-flex align-items-center"><a href="#about" class="ab">About</a>
+            </button>
+          </div> -->
+        </div>
+      </div>
+    </section>
+
+
+
+
+    </section><!-- /Hero Section -->
+
+    <section id="about" class="about section">
+
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>About Me</h2>
+        <h6>"I am Vishal, a Full Stack MERN Developer skilled in building user-friendly web applications, eager to start
+          my IT career."</h6>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-4 justify-content-center">
+          <div class="col-lg-4">
+            <img src="assets/img/my img.jpg" class="img-fluid" alt="">
+          </div>
+          <div class="col-lg-8 content">
+            <h2>Full Stack MERN Developer.</h2>
+
+            <div class="row">
+              <div class="col-lg-6">
+                <ul>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Birthday:</strong> <span>25 April 2003</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Website:</strong> <span>—</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Phone:</strong> <span>9500627381</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>City:</strong> <span>Pudukkottai, Tamil Nadu</span>
+                  </li>
+                </ul>
+              </div>
+              <div class="col-lg-6">
+                <ul>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Age:</strong> <span>22</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Degree:</strong> <span>Diploma in EEE | Full Stack
+                      MERN Developer</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Email:</strong>
+                    <span>vishal.s.fullstack@gmail.com</span>
+                  </li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Freelance:</strong> <span>Available</span></li>
+                </ul>
+              </div>
+            </div>
+            <p class="py-3">
+              I have completed a Full Stack MERN development course where I created several projects that showcase my
+              skills in frontend and backend development. I am enthusiastic about starting my career in IT and
+              contributing to innovative projects that make an impact.
+              Completed a Full Stack MERN development course with hands-on experience in building responsive and
+              scalable web applications.
+              Developed several real-time projects that demonstrate strong skills in React.js, Node.js, Express.js, and
+              MongoDB.
+              Proficient in creating RESTful APIs, dynamic UIs, and handling both frontend and backend logic.
+              Familiar with version control (Git), debugging, and deploying applications.
+              Quick learner with a strong passion for coding and problem-solving.
+
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="skills" class="skills section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Skills</h2>
+        <p>"My technical skills and tools I use as a Full Stack MERN Developer"</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row skills-content skills-animation">
+
+          <div class="col-lg-6">
+
+            <div class="progress">
+              <span class="skill"><span>HTML</span> <i class="val">100%</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">
+                </div>
+              </div>
+            </div><!-- End Skills Item -->
+
+            <div class="progress">
+              <span class="skill"><span>CSS</span> <i class="val">90%</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+                </div>
+              </div>
+            </div><!-- End Skills Item -->
+
+            <div class="progress">
+              <span class="skill"><span>JavaScript</span> <i class="val">85%</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+                </div>
+              </div>
+            </div><!-- End Skills Item -->
+
+            <div class="progress">
+              <span class="skill"><span>React</span> <i class="val">85%</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+                </div>
+              </div>
+            </div><!-- End Skills Item -->
+            <div class="progress">
+              <span class="skill"><span>Frameworks</span> <i class="val">89%</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="89" aria-valuemin="0" aria-valuemax="100">
+                </div>
+              </div>
+            </div><!-- End Skills Item -->
+          </div>
+
+          <div class="col-lg-6">
+
+            <div class="progress">
+              <span class="skill"><span>Node.js</span> <i class="val">80%</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+                </div>
+              </div>
+            </div><!-- End Skills Item -->
+
+            <div class="progress">
+              <span class="skill"><span>Express.js</span> <i class="val">80%</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+                </div>
+              </div>
+            </div><!-- End Skills Item -->
+
+            <div class="progress">
+              <span class="skill"><span>MongoDB</span> <i class="val">75%</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+                </div>
+              </div>
+            </div><!-- End Skills Item -->
+
+            <div class="progress">
+              <span class="skill"><span>Git/GitHub</span> <i class="val">70%</i></span>
+              <div class="progress-bar-wrap">
+                <div class="progress-bar" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
+                </div>
+              </div>
+            </div>
+            <!-- End Skills Item -->
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section><!-- /Skills Section -->
+
+    <!-- Stats Section -->
+    <section id="stats" class="stats section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Facts</h2>
+        <h6>Some key highlights from my learning journey as a Full Stack MERN Developer</h6>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-3 col-md-6">
+            <div class="stats-item text-center w-100 h-100">
+              <span data-purecounter-start="0" data-purecounter-end="8" data-purecounter-duration="1"
+                class="purecounter"></span>
+              <p>Projects</p>
+            </div>
+          </div><!-- End Stats Item -->
+
+          <div class="col-lg-3 col-md-6">
+            <div class="stats-item text-center w-100 h-100">
+              <span data-purecounter-start="0" data-purecounter-end="3" data-purecounter-duration="1"
+                class="purecounter"></span>
+              <p>Certificates</p>
+            </div>
+          </div><!-- End Stats Item -->
+
+          <div class="col-lg-3 col-md-6">
+            <div class="stats-item text-center w-100 h-100">
+              <span data-purecounter-start="0" data-purecounter-end="1200" data-purecounter-duration="1"
+                class="purecounter"></span>
+              <p>Hours of Practice</p>
+            </div>
+          </div><!-- End Stats Item -->
+
+          <div class="col-lg-3 col-md-6">
+            <div class="stats-item text-center w-100 h-100">
+              <span data-purecounter-start="0" data-purecounter-end="2" data-purecounter-duration="1"
+                class="purecounter"></span>
+              <p>Team Projects</p>
+            </div>
+          </div><!-- End Stats Item -->
+
+        </div>
+
+      </div>
+
+    </section>
+    <section id="resume" class="timeline-section">
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Education & Experience</h2>
+        <h6>My academic and professional journey</h6>
+      </div>
+
+      <div class="container">
+        <div class="main-timeline">
+
+          <!-- Education 1 -->
+          <div class="timeline left">
+            <div class="content">
+              <h3>2019 - 2022</h3>
+              <h4>Diploma in Engineering (DEE)</h4>
+              <h5>Polytechnic, Pudukkottai</h5>
+              <p>Completed Diploma in Engineering with focus on practical applications in software and engineering.</p>
+              <ul>
+                <li>Studied core engineering subjects with practical lab work.</li>
+                <li>Developed mini-projects in electronics and software integration.</li>
+                <li>Learned programming fundamentals, basic networking, and database management.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Education 2 -->
+          <div class="timeline right">
+            <div class="content">
+              <h3>2025 (6 Months)</h3>
+              <h4>Full Stack Development Course</h4>
+              <h5>Uk infotech Institute / Ofline</h5>
+              <p>Learned HTML, CSS, JavaScript, Node.js, React, and database management with hands-on projects.</p>
+              <ul>
+                <li>Built interactive web applications as part of course projects.</li>
+                <li>Implemented front-end designs with responsive layouts.</li>
+                <li>Practiced back-end logic, REST APIs, and database integration.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Experience 1 -->
+          <div class="timeline left">
+            <div class="content">
+              <h3>2025 - Present</h3>
+              <h4>Full Stack Developer</h4>
+              <h5>uk info-tech, Pudukkottai</h5>
+              <p>Study in web applications using React, Node.js, and MongoDB. Optimize performance and
+                ensure scalability.</p>
+              <ul>
+                <li> Study in Designed and developed full-stack web applications.</li>
+                <li>Improved website performance and optimized code efficiency.</li>
+                <li>Worked collaboratively with teams on feature implementation.</li>
+                <li>Maintained database schemas and ensured data consistency.</li>
+              </ul>
+            </div>
+          </div>
+
+
+          <!-- Experience 2 (Updated as Project Experience) -->
+          <div class="timeline right">
+            <div class="content">
+              <h3>2025</h3>
+              <h4>Project Developer (During Course)</h4>
+              <h5>Self-Learning / Course Projects</h5>
+              <p>Worked on multiple web development projects while completing my diploma and learning full-stack
+                development skills.</p>
+              <ul>
+                <li>Created responsive and interactive websites using HTML, CSS, and JavaScript.</li>
+
+                <li>Implemented front-end designs and connected them with backend logic.</li>
+                <li>Built a personal portfolio website to showcase projects.</li>
+                <li>Practiced version control using Git and collaborated with peers on mini-projects.</li>
+              </ul>
+            </div>
+          </div>
+
+    </section>
+
+
+
+
+    <section id="services" class="services section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Services</h2>
+        <h6>Skills and technologies I use to build modern web applications.</h6>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+        <div class="row gy-4">
+
+          <!-- Service Item 1 -->
+          <div class="col-lg-4 col-md-6 " id="frondend" data-aos="fade-up" data-aos-delay="100">
+            <div class="service-item item-cyan position-relative">
+              <div class="icon">
+                <i class="bi bi-laptop"></i>
+              </div>
+              <a href="#" class="stretched-link">
+                <h3>Frontend Development</h3>
+              </a>
+              <p id="id">Building responsive, user-friendly websites using HTML, CSS, JavaScript, and modern frameworks
+                like
+                React and Bootstrap.</p>
+            </div>
+          </div><!-- End Service Item -->
+
+          <!-- Service Item 2 -->
+          <div class="col-lg-4 col-md-6" id="backend" iddata-aos="fade-up" data-aos-delay="200">
+            <div class="service-item item-orange position-relative">
+              <div class="icon">
+                <i class="bi bi-server"></i>
+              </div>
+              <a href="#" class="stretched-link">
+                <h3>Backend Development</h3>
+              </a>
+              <p>Creating robust server-side logic and APIs using Node.js, Express, and database technologies like
+                MongoDB and MySQL.</p>
+            </div>
+          </div><!-- End Service Item -->
+
+          <!-- Service Item 3 -->
+          <div class="col-lg-4 col-md-6" id="database" data-aos="fade-up" data-aos-delay="300">
+            <div class="service-item item-teal position-relative">
+              <div class="icon">
+                <i class="bi bi-cloud"></i>
+              </div>
+              <a href="#" class="stretched-link">
+                <h3>Database Management</h3>
+              </a>
+              <p>Designing and managing databases to store and retrieve data efficiently with MongoDB and MySQL.</p>
+            </div>
+          </div><!-- End Service Item -->
+
+          <!-- Service Item 4 -->
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" id="responsive" data-aos-delay="400">
+            <div class="service-item item-red position-relative">
+              <div class="icon">
+                <i class="bi bi-phone"></i>
+              </div>
+              <a href="#" class="stretched-link">
+                <h3>Responsive Design</h3>
+              </a>
+              <p>Ensuring websites work perfectly on all devices using CSS frameworks like Bootstrap and responsive
+                design principles.</p>
+            </div>
+          </div><!-- End Service Item -->
+
+          <!-- Service Item 5 -->
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" id="version" data-aos-delay="500">
+            <div class="service-item item-indigo position-relative">
+              <div class="icon">
+                <i class="bi bi-tools"></i>
+              </div>
+              <a href="#" class="stretched-link">
+                <h3>Version Control & Deployment</h3>
+              </a>
+              <p>Using Git and GitHub for version control and deploying applications on platforms like Netlify, Vercel,
+                or Heroku.</p>
+            </div>
+          </div><!-- End Service Item -->
+
+          <!-- Service Item 6 -->
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" id="frame" data-aos-delay="600">
+            <div class="service-item item-pink position-relative">
+              <div class="icon">
+                <i class="bi bi-code-slash"></i>
+              </div>
+              <a href="#" class="stretched-link">
+                <h3>Frontend Frameworks</h3>
+              </a>
+              <p>Experienced in building responsive interfaces using frameworks like Bootstrap, Material-UI, and React
+                for modern web apps.</p>
+            </div>
+          </div><!-- End Service Item -->
+
+        </div>
+      </div>
+
+    </section>
+    <section id="portfolio" class="portfolio section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Projects</h2>
+        <h6>My projects using modern web technologies: HTML, CSS, JavaScript, React, Node.js, and databases.</h6>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
+
+          <!-- Portfolio Filters -->
+          <ul class="portfolio-filters isotope-filters" data-aos="fade-up" data-aos-delay="100">
+            <li data-filter="*" class="filter-active">All</li>
+            <li data-filter=".filter-app">Frontend</li>
+            <li data-filter=".filter-product">Backend</li>
+            <li data-filter=".filter-branding">Database</li>
+          </ul><!-- End Portfolio Filters -->
+
+          <!-- Portfolio Container -->
+          <div class="row gy-4 isotope-container" data-aos="fade-up" data-aos-delay="200">
+
+            <!-- Project 1 -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <a href="https://github.com/vishaldev111/bootstrap-project.git" target="_blank">
+                <img src="assets/img/masonry-portfolio/masonry-portfolio-1.jpg" class="img-fluid" alt="Frond-end "
+                  style="height: 350px; object-fit: cover; width: 100%;">
+              </a>
+              <div class="portfolio-info">
+                <h4>Bootstrap-Project</h4>
+                <p>Bootstrap use to create with HTML, CSS, porfolio template.</p>
+                <a href="https://github.com/vishaldev111/bootstrap-project.git" target="_blank" class="details-link">
+                  <i class="bi bi-github"></i>
+                </a>
+              </div>
+            </div><!-- End Project 1 -->
+
+            <!-- Project 2 -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
+              <a href="https://github.com/vishaldev111/Login-forme-link-in-xampp.git" target="_blank">
+                <img src="assets/img/masonry-portfolio/masonry-portfolio-11.jpg" class="img-fluid" alt="Backend Project"
+                  style="height: 350px; object-fit: cover; width: 100%;">
+              </a>
+              <div class="portfolio-info">
+                <h4>Login From</h4>
+                <p>Create a responsive and collect a data from curud operation use this login form </p>
+                <a href="https://github.com/vishaldev111/Login-forme-link-in-xampp.git" target="_blank"
+                  class="details-link">
+                  <i class="bi bi-github"></i>
+                </a>
+              </div>
+            </div><!-- End Project 2 -->
+
+            <!-- Project 3 -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <a href="https://github.com/vishaldev111/calculator-project-.git" target="_blank">
+                <img src="assets/img/masonry-portfolio/cal.png" class="img-fluid" alt="Frond-end "
+                  style="height: 350px; object-fit: cover; width: 100%;">
+              </a>
+              <div class="portfolio-info">
+                <h4>Calculator</h4>
+                <p> HTML, CSS, javascript, use to create calculator.</p>
+                <a href="https://github.com/vishaldev111/calculator-project-.git" target="_blank" class="details-link">
+                  <i class="bi bi-github"></i>
+                </a>
+              </div>
+            </div>
+            <!-- Project 3 end  -->
+
+            <!-- < project 4 -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <a href="https://github.com/vishaldev111/basic-css-project.git" target="_blank">
+                <img src="assets/img/masonry-portfolio/css.png" class="img-fluid" alt="Frond-end "
+                  style="height: 350px; object-fit: cover; width: 100%;">
+              </a>
+              <div class="portfolio-info">
+                <h4>E-commerce website</h4>
+                <p> Only HTML, CSS, use to create a website</p>
+                <a href="https://github.com/vishaldev111/basic-css-project.git" target="_blank" class="details-link">
+                  <i class="bi bi-github"></i>
+                </a>
+              </div>
+            </div>
+            <!-- Project 4 end  -->
+
+
+
+
+
+            <!-- Project 3 -->
+            <!-- <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
+              <a href="https://github.com/your-username/sql-database" target="_blank">
+                <img src="assets/img/masonry-portfolio/masonry-portfolio-3.jpg" class="img-fluid" alt=""
+                  style="object-fit: cover; width: 100%;">
+              </a>
+              <div class="portfolio-info">
+                <h4>SQL Database</h4>
+                <p>Database design and management with MySQL for blog and e-commerce applications.</p>
+                <a href="https://github.com/your-username/sql-database" target="_blank" class="details-link">
+                  <i class="bi bi-github"></i>
+                </a>
+              </div>
+            </div>End Project 3 -->
+
+            <!-- Project 4 -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <a href="https://github.com/vishaldev111/basic-portfolio.git" target="_blank">
+                <img src="assets/img/masonry-portfolio/por.png" class="img-fluid" alt="Frond-end "
+                  style="height: 350px; object-fit: cover; width: 100%;">
+              </a>
+              <div class="portfolio-info">
+                <h4>Portfolio template</h4>
+                <p>material ui, HTML, CSS tool use to create a portfolio template.</p>
+                <a href="https://github.com/vishaldev111/basic-portfolio.git" target="_blank" class="details-link">
+                  <i class="bi bi-github"></i>
+                </a>
+              </div>
+            </div><!-- End Project 4 -->
+
+            <!-- Project 5 -->
+            <!-- <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
+              <a href="https://github.com/your-username/dashboard-card" target="_blank">
+                <img src="assets/img/masonry-portfolio/masonry-portfolio-5.jpg" class="img-fluid" alt=""
+                  style="height: 350px;">
+              </a>
+              <div class="portfolio-info">
+                <h4>Dashboard Card</h4>
+                <p>Interactive dashboard cards with frontend JS and backend API integration.</p>
+                <a href="https://github.com/your-username/dashboard-card" target="_blank" class="details-link">
+                  <i class="bi bi-github"></i>
+                </a>
+              </div>
+            </div>End Project 5 -->
+            <!-- < project 4 frondend -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <a href="https://github.com/vishaldev111/My-portfolio.git" target="_blank">
+                <img src="assets/img/masonry-portfolio/masonry-portfolio-4.jpg" class="img-fluid" alt="Frond-end "
+                  style="height: 350px; object-fit: cover; width: 100%;">
+              </a>
+              <div class="portfolio-info">
+                <h4>Portfolio</h4>
+                <p>Create a own Portfolio</p>
+                <a href="https://github.com/vishaldev111/My-portfolio.git" target="_blank" class="details-link">
+                  <i class="bi bi-github"></i>
+                </a>
+              </div>
+            </div>
+            <!-- Project 5 froend  -->
+
+          </div><!-- End Portfolio Container -->
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <section id="contact" class="contact section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Contact</h2>
+        <p>Feel free to reach out for collaborations, project inquiries, or just to say hello.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="info-wrap" data-aos="fade-up" data-aos-delay="200">
+          <div class="row gy-5">
+
+            <div class="col-lg-4">
+              <div class="info-item d-flex align-items-center">
+                <i class="bi bi-geo-alt flex-shrink-0"></i>
+                <div>
+                  <h3>Address</h3>
+                  <p>Alangudi,Pudukkottai-622 301,Tamil nadu</p>
+                </div>
+              </div>
+            </div><!-- End Info Item -->
+
+            <div class="col-lg-4">
+              <div class="info-item d-flex align-items-center">
+                <i class="bi bi-telephone flex-shrink-0"></i>
+                <div>
+                  <h3>Call<br></h3>
+                  <p>+91 9500627381</p>
+                </div>
+              </div>
+            </div><!-- End Info Item -->
+
+            <div class="col-lg-4">
+              <div class="info-item d-flex align-items-center">
+                <i class="bi bi-envelope flex-shrink-0"></i>
+                <div>
+                  <h3>Email</h3>
+                  <p>vishal.s.fullstack@gmail.com</p>
+                </div>
+              </div>
+            </div><!-- End Info Item -->
+
+          </div>
+        </div>
+
+        <form action="forms/contact.php" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="300">
+          <div class="row gy-4">
+
+            <div class="col-md-6">
+              <input type="text" name="name" class="form-control" placeholder="Your Name" required="">
+            </div>
+
+            <div class="col-md-6 ">
+              <input type="email" class="form-control" name="email" placeholder="Your Email" required="">
+            </div>
+
+            <div class="col-md-12">
+              <input type="text" class="form-control" name="subject" placeholder="Subject" required="">
+            </div>
+
+            <div class="col-md-12">
+              <textarea class="form-control" name="message" rows="6" placeholder="Message" required=""></textarea>
+            </div>
+            <div class="col-md-12 text-center">
+              <div class="loading">Loading</div>
+              <div class="error-message"></div>
+              <div class="sent-message">Your message has been sent. Thank you!</div>
+
+              <div style="text-align: center; margin-top: 20px;">
+                <button type="submit" class="resume-btn">Send Message</button>
+              </div>
+
+
+            </div>
+
+          </div>
+        </form><!-- End Contact Form -->
+
+      </div>
+
+    </section>
+
+  </main>
+  <footer class="ftco-footer ftco-section">
+    <div class="container">
+      <div class="row mb-5">
+        <!-- About -->
+        <div class="col-md-6 col-lg-3">
+          <div class="ftco-footer-widget mb-4">
+            <h2 class="ftco-heading-2">About</h2>
+
+            <p class="text-primary">Crafting clean, efficient, and user-focused web solutions—end to end.</p>
+
+
+
+            <ul class="ftco-footer-social list-unstyled float-md-left float-lft mt-5 ">
+              <li class="ftco-animate">
+                <a href="https://twitter.com/yourtwitter" target="_blank">
+                  <span class="fab fa-twitter"></span>
+                </a>
+              </li>
+              <li class="ftco-animate">
+                <a href="https://facebook.com/yourfacebook" target="_blank">
+                  <span class="fab fa-facebook-f"></span>
+                </a>
+              </li>
+              <li class="ftco-animate">
+                <a href="https://www.instagram.com/yourusername" target="_blank">
+                  <span class="fab fa-instagram"></span>
+                </a>
+              </li>
+            </ul>
+
+          </div>
+        </div>
+
+        <!-- Links -->
+        <div class="col-md-6 col-lg-3">
+          <div class="ftco-footer-widget mb-4 ml-md-4">
+            <h2 class="ftco-heading-2">Links</h2>
+            <ul class="list-unstyled">
+              <li><a href="#hero"><span class="icon-long-arrow-right mr-2"></span>Home</a></li>
+              <li><a href="#about"><span class="icon-long-arrow-right mr-2"></span>About</a></li>
+              <li><a href="#skills"><span class="icon-long-arrow-right mr-2"></span>Skills</a></li>
+              <li><a href="#resume"><span class="icon-long-arrow-right mr-2"></span>Education</a></li>
+              <li><a href="#services"><span class="icon-long-arrow-right mr-2"></span>Services</a></li>
+              <li><a href="#portfolio"><span class="icon-long-arrow-right mr-2"></span>Projects</a></li>
+              <li><a href="#contact"><span class="icon-long-arrow-right mr-2"></span>Contact</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Services -->
+        <div class="col-md-6 col-lg-3">
+          <div class="ftco-footer-widget mb-4">
+            <h2 class="ftco-heading-2">Services</h2>
+            <ul class="list-unstyled">
+              <li><a href="#services"><span class="icon-long-arrow-right mr-2"></span>Frontend Development</a></li>
+              <li><a href="#services"><span class="icon-long-arrow-right mr-2"></span>Backend Development</a></li>
+              <li><a href="#services"><span class="icon-long-arrow-right mr-2"></span>Database Management</a></li>
+              <li><a href="#services"><span class="icon-long-arrow-right mr-2"></span>Responsive Design</a></li>
+              <li><a href="#services"><span class="icon-long-arrow-right mr-2"></span>Version Control & Deployment</a>
+              </li>
+              <li><a href="#services"><span class="icon-long-arrow-right mr-2"></span>Frontend Frameworks</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Contact -->
+        <div class="col-md-6 col-lg-3">
+          <div class="ftco-footer-widget mb-4">
+            <h2 class="ftco-heading-2">Have a Questions?</h2>
+            <div class="block-23 mb-3">
+              <ul>
+                <li>
+                  <span class="icon icon-map-marker"></span>
+                  <p class="text-primary">Let's connect and build something great.</p>
+
+                </li>
+                <li>
+                  <a href="tel:+1234567890"><span class="icon icon-phone"></span><span class="text">+91 9500627381
+                    </span></a>
+                </li>
+                <li>
+                  <a href="mailto:dev@yourdomain.com"><span class="icon icon-envelope"></span><span
+                      class="text">vishal.s.fullstack@gmail.com</span></a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="row">
+        <div class="col-md-12 text-center">
+          <p>
+            Copyright &copy;
+            <script>document.write(new Date().getFullYear());</script> All rights reserved |
+            This template is made with <i class="icon-heart color-danger" aria-hidden="true"></i> by
+            <a href="https://colorlib.com" target="_blank" rel="noopener noreferrer">Colorlib</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
+      class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      document.querySelectorAll(".progress").forEach(progress => {
+        const val = progress.querySelector(".val");
+        const bar = progress.querySelector(".progress-bar");
+        const percent = parseInt(val.textContent);
+        bar.style.width = percent + "%";
+      });
+    });
+  </script>
+  <script>
+    const typingText = document.querySelector('.typing-text');
+    const words = ['Full Stack Developer', 'Web Designer', 'Problem Solver'];
+
+    let wordIndex = 0;
+    let charIndex = 0;
+    let isDeleting = false;
+
+    function typeEffect() {
+      const currentWord = words[wordIndex];
+
+      // Typing or deleting logic
+      if (isDeleting) {
+        charIndex--;
+      } else {
+        charIndex++;
+      }
+
+      // Update text content
+      typingText.textContent = currentWord.substring(0, charIndex);
+
+      // Set typing speed
+      let delay = isDeleting ? 80 : 120;
+
+      // Pause at end of word
+      if (!isDeleting && charIndex === currentWord.length) {
+        delay = 1500; // pause before deleting
+        isDeleting = true;
+      }
+
+      // Move to next word
+      if (isDeleting && charIndex === 0) {
+        isDeleting = false;
+        wordIndex = (wordIndex + 1) % words.length;
+        delay = 500; // pause before typing next word
+      }
+
+      setTimeout(typeEffect, delay);
+    }
+
+    // Start typing when page loads
+    document.addEventListener('DOMContentLoaded', typeEffect);
+
+
+  </script>
+
+
+
+</body>
+
+</html>
